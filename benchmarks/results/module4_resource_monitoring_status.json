@@ -1,0 +1,8 @@
+{
+  "module": "Module 4 - Linux Resource Monitoring",
+  "status": "verified",
+  "source": "Linux /proc/stat and /proc/meminfo",
+  "cpu_sampling_interval_ms": 500,
+  "verification_output_contains_passed": true,
+  "verified_at_utc": "2026-12-11T20:36:22.927930+00:00"
+}

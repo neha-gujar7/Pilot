@@ -1,0 +1,17 @@
+# Model binaries and datasets
+*.pth
+*.onnx
+*.pt
+*.csv
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Build files
+build/
+cmake-build-*/
+
+# Generated test videos
+*.avi
+*.mp4

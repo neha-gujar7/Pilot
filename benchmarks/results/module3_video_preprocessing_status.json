@@ -1,0 +1,15 @@
+{
+  "module": "Module 3 - Video Input and Preprocessing",
+  "status": "verified",
+  "test_video": "/content/edgepilot_test_video.avi",
+  "target_input_shape": [
+    1,
+    3,
+    320,
+    320
+  ],
+  "pixel_format": "RGB",
+  "dtype": "float32",
+  "normalization": "[0, 1]",
+  "verified_at_utc": "2026-12-11T20:30:46.888973+00:00"
+}
