@@ -1,0 +1,9 @@
+{
+  "mode": "int8",
+  "total_frames": 90,
+  "average_latency_ms": 103.64,
+  "p95_latency_ms": 202.13,
+  "model_switches": 0,
+  "detections": 0,
+  "exit_code": 0
+}

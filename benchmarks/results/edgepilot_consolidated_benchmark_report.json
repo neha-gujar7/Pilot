@@ -1,0 +1,115 @@
+{
+  "project": "EdgePilot",
+  "title": "Consolidated Benchmark and Validation Summary",
+  "generated_at_utc": "2026-12-12T18:01:33.544617+00:00",
+  "model_optimization": {
+    "fp32_size_mb": 13.633,
+    "int8_size_mb": 5.037,
+    "size_reduction_percent": 63.05,
+    "int8_status": "prototype",
+    "accuracy_verified": false
+  },
+  "real_image_validation": {
+    "images_evaluated": 2,
+    "fp32_detections": 6,
+    "int8_detections": 6,
+    "matched_detections": 6,
+    "combined_mean_iou": 0.8872,
+    "status": "preliminary_validation_passed",
+    "accuracy_verified": false
+  },
+  "adaptive_runtime_validation": {
+    "normal_cpu": {
+      "scheduler_selection": {
+        "FP32": 10
+      },
+      "actual_execution": {
+        "FP32": 10
+      },
+      "mean_inference_time_ms": 285.36
+    },
+    "cpu_stress": {
+      "scheduler_selection": {
+        "INT8": 10
+      },
+      "actual_execution": {
+        "INT8": 10
+      },
+      "mean_inference_time_ms": 261.54
+    },
+    "selection_execution_match": true,
+    "speedup_claim_verified": false
+  },
+  "environment": {
+    "platform": "Google Colab",
+    "execution_device": "CPU",
+    "qualcomm_hardware_tested": false
+  },
+  "limitations": [
+    "Real-image validation used only two images.",
+    "No ground-truth accuracy evaluation was performed.",
+    "INT8 accuracy is not verified.",
+    "Runtime measurements were collected under different CPU conditions.",
+    "No Qualcomm hardware validation was performed."
+  ],
+  "overall_status": "engineering_validation_completed_with_limitations",
+  "final_validation": {
+    "date": "2026-12-13",
+    "platform": "Google Colab CPU",
+    "runtime": "C++17, OpenCV, ONNX Runtime",
+    "benchmarks": {
+      "FP32": {
+        "frames": 90,
+        "average_latency_ms": 202.2,
+        "p95_latency_ms": 550.9,
+        "model_switches": 0,
+        "detections": 28
+      },
+      "INT8": {
+        "frames": 90,
+        "average_latency_ms": 103.64,
+        "p95_latency_ms": 202.13,
+        "model_switches": 0,
+        "detections": 0
+      },
+      "Adaptive": {
+        "frames": 90,
+        "average_latency_ms": 169.37,
+        "p95_latency_ms": 294.9,
+        "model_switches": 2,
+        "detections": 28,
+        "observed_transition": "FP32 -> INT8 -> FP32"
+      },
+      "Adaptive_CPU_Stress": {
+        "frames": 90,
+        "average_latency_ms": 162.2,
+        "p95_latency_ms": 288.39,
+        "model_switches": 0,
+        "detections": 28,
+        "peak_sampled_cpu_percent": 63.16,
+        "cpu_threshold_percent": 75,
+        "threshold_reached": false
+      }
+    },
+    "model_validation": {
+      "fp32_model_size_mb": 13.633,
+      "int8_model_size_mb": 5.037,
+      "size_reduction_percent": 63.05,
+      "two_image_comparison": {
+        "fp32_detections": 6,
+        "int8_detections": 6,
+        "matched_detections": 6,
+        "combined_mean_iou": 0.8872,
+        "scope": "Agreement on two test images; not ground-truth accuracy"
+      }
+    },
+    "limitations": [
+      "INT8 prototype produced zero detections on the synthetic benchmark video.",
+      "INT8 accuracy has not been comprehensively verified.",
+      "Only two real images were used for model agreement comparison.",
+      "The controlled CPU stress run did not reach the 75% scheduler threshold.",
+      "Benchmark runs had different CPU conditions; latency comparisons are not controlled speedup measurements.",
+      "Testing was performed on Google Colab CPU, not Qualcomm hardware."
+    ]
+  }
+}

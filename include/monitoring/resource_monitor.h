@@ -9,7 +9,7 @@ struct CpuStats {
     std::uint64_t idle = 0;
 };
 
-struct ResourceSnapshot {
+struct SystemResourceSnapshot {
     double cpu_usage_percent = 0.0;
     std::uint64_t ram_total_mb = 0;
     std::uint64_t ram_available_mb = 0;
@@ -20,7 +20,7 @@ class ResourceMonitor {
 public:
     // Samples CPU counters twice, with the requested interval between readings.
     // Reads RAM from /proc/meminfo. Intended for Linux systems.
-    ResourceSnapshot sample(int interval_ms = 500) const;
+    SystemResourceSnapshot sample(int interval_ms = 500) const;
 
 private:
     static CpuStats readCpuStats();

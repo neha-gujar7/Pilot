@@ -1,0 +1,53 @@
+{
+    "project": "EdgePilot",
+    "architecture": "SSDLite320_MobileNet_V3_Large",
+    "input": {
+        "shape": [
+            1,
+            3,
+            320,
+            320
+        ],
+        "format": "RGB",
+        "range": [
+            0.0,
+            1.0
+        ]
+    },
+    "models": {
+        "fp32": {
+            "path": "models/fp32/ssdlite_mobilenet_v3_fp32.onnx",
+            "precision": "FP32",
+            "status": "validated"
+        },
+        "int8": {
+            "path": "models/int8/ssdlite_mobilenet_v3_int8_prototype.onnx",
+            "precision": "INT8",
+            "status": "prototype",
+            "calibration_images": 2,
+            "accuracy_verified": false
+        }
+    },
+    "prototype_benchmark": {
+        "fp32_size_mb": 13.633,
+        "int8_size_mb": 5.037,
+        "size_reduction_percent": 63.05,
+        "box_max_abs_difference": 301.2543,
+        "box_mean_abs_difference": 99.5058,
+        "score_max_abs_difference": 0.06761,
+        "score_mean_abs_difference": 0.01391,
+        "label_matches": 250,
+        "label_total": 300,
+        "calibration_images": 2,
+        "accuracy_verified": false,
+        "status": "prototype"
+    },
+    "real_image_validation": {
+        "report": "benchmarks/results/fp32_vs_int8_real_image_validation.json",
+        "status": "preliminary_validation_passed",
+        "images_evaluated": 2,
+        "matched_detections": 6,
+        "combined_mean_iou": 0.8872,
+        "accuracy_verified": false
+    }
+}

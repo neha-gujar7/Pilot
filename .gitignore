@@ -15,3 +15,36 @@ cmake-build-*/
 # Generated test videos
 *.avi
 *.mp4
+
+
+# EdgePilot local dependencies and generated files
+third_party/
+backups/
+module5/build_fresh/
+module7/build_adaptive/
+build_adaptive/
+
+# Local calibration data and generated test assets
+calibration_images/
+test_data/
+
+# Temporary test executables and binaries
+cpp_ort_inference_test
+cpp_ort_test
+*.o
+*.a
+*.so
+
+# Python environments
+.venv/
+venv/
+
+
+# All generated build directories
+**/build*/
+**/cmake-build-*/
+
+# Model binaries (retain model_registry.json)
+models/**/*.onnx
+models/**/*.pth
+models/**/*.pt

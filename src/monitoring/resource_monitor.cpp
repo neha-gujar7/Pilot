@@ -65,7 +65,7 @@ void ResourceMonitor::readMemoryStats(std::uint64_t& total_kb,
     }
 }
 
-ResourceSnapshot ResourceMonitor::sample(int interval_ms) const {
+SystemResourceSnapshot ResourceMonitor::sample(int interval_ms) const {
     if (interval_ms < 1) {
         throw std::invalid_argument("interval_ms must be at least 1.");
     }
@@ -77,7 +77,7 @@ ResourceSnapshot ResourceMonitor::sample(int interval_ms) const {
     const std::uint64_t total_delta = after.total - before.total;
     const std::uint64_t idle_delta = after.idle - before.idle;
 
-    ResourceSnapshot result;
+    SystemResourceSnapshot result;
     if (total_delta > 0) {
         const double busy = static_cast<double>(total_delta - idle_delta);
         result.cpu_usage_percent = (busy / static_cast<double>(total_delta)) * 100.0;

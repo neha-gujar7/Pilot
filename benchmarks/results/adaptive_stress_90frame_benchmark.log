@@ -1,0 +1,152 @@
+EdgePilot Module 7 runtime started
+Execution mode: adaptive
+frame=0 scheduler_preference=FP32 executed=FP32 cpu=60.00% ram=13.10% inference_ms=253.40 detections_ge_0.25=0
+frame=1 scheduler_preference=FP32 executed=FP32 cpu=0.00% ram=13.11% inference_ms=131.14 detections_ge_0.25=1
+frame=2 scheduler_preference=FP32 executed=FP32 cpu=5.00% ram=13.11% inference_ms=134.80 detections_ge_0.25=0
+frame=3 scheduler_preference=FP32 executed=FP32 cpu=0.00% ram=13.11% inference_ms=130.74 detections_ge_0.25=0
+frame=4 scheduler_preference=FP32 executed=FP32 cpu=10.00% ram=13.11% inference_ms=137.99 detections_ge_0.25=0
+frame=5 scheduler_preference=FP32 executed=FP32 cpu=0.00% ram=13.11% inference_ms=139.53 detections_ge_0.25=0
+frame=6 scheduler_preference=FP32 executed=FP32 cpu=0.00% ram=13.11% inference_ms=142.61 detections_ge_0.25=1
+frame=7 scheduler_preference=FP32 executed=FP32 cpu=0.00% ram=13.11% inference_ms=130.41 detections_ge_0.25=1
+frame=8 scheduler_preference=FP32 executed=FP32 cpu=4.76% ram=13.11% inference_ms=148.73 detections_ge_0.25=0
+frame=9 scheduler_preference=FP32 executed=FP32 cpu=0.00% ram=13.11% inference_ms=140.67 detections_ge_0.25=0
+frame=10 scheduler_preference=FP32 executed=FP32 cpu=0.00% ram=13.11% inference_ms=152.31 detections_ge_0.25=0
+frame=11 scheduler_preference=FP32 executed=FP32 cpu=0.00% ram=13.11% inference_ms=140.38 detections_ge_0.25=0
+frame=12 scheduler_preference=FP32 executed=FP32 cpu=0.00% ram=13.11% inference_ms=164.71 detections_ge_0.25=0
+frame=13 scheduler_preference=FP32 executed=FP32 cpu=0.00% ram=13.11% inference_ms=133.64 detections_ge_0.25=1
+frame=14 scheduler_preference=FP32 executed=FP32 cpu=0.00% ram=13.11% inference_ms=145.29 detections_ge_0.25=0
+frame=15 scheduler_preference=FP32 executed=FP32 cpu=0.00% ram=13.11% inference_ms=142.68 detections_ge_0.25=1
+frame=16 scheduler_preference=FP32 executed=FP32 cpu=5.00% ram=13.11% inference_ms=155.13 detections_ge_0.25=1
+frame=17 scheduler_preference=FP32 executed=FP32 cpu=5.00% ram=13.11% inference_ms=136.15 detections_ge_0.25=0
+frame=18 scheduler_preference=FP32 executed=FP32 cpu=0.00% ram=13.11% inference_ms=135.30 detections_ge_0.25=1
+frame=19 scheduler_preference=FP32 executed=FP32 cpu=4.76% ram=13.11% inference_ms=155.28 detections_ge_0.25=0
+frame=20 scheduler_preference=FP32 executed=FP32 cpu=0.00% ram=13.11% inference_ms=149.14 detections_ge_0.25=0
+frame=21 scheduler_preference=FP32 executed=FP32 cpu=20.00% ram=13.11% inference_ms=141.13 detections_ge_0.25=0
+frame=22 scheduler_preference=FP32 executed=FP32 cpu=0.00% ram=13.11% inference_ms=139.40 detections_ge_0.25=0
+frame=23 scheduler_preference=FP32 executed=FP32 cpu=0.00% ram=13.11% inference_ms=141.13 detections_ge_0.25=0
+frame=24 scheduler_preference=FP32 executed=FP32 cpu=0.00% ram=13.11% inference_ms=127.69 detections_ge_0.25=0
+frame=25 scheduler_preference=FP32 executed=FP32 cpu=15.00% ram=13.11% inference_ms=129.39 detections_ge_0.25=1
+frame=26 scheduler_preference=FP32 executed=FP32 cpu=0.00% ram=13.11% inference_ms=136.14 detections_ge_0.25=0
+frame=27 scheduler_preference=FP32 executed=FP32 cpu=0.00% ram=13.11% inference_ms=138.14 detections_ge_0.25=0
+frame=28 scheduler_preference=FP32 executed=FP32 cpu=4.76% ram=13.11% inference_ms=140.19 detections_ge_0.25=1
+frame=29 scheduler_preference=FP32 executed=FP32 cpu=0.00% ram=13.11% inference_ms=175.58 detections_ge_0.25=0
+frame=30 scheduler_preference=FP32 executed=FP32 cpu=0.00% ram=13.11% inference_ms=141.63 detections_ge_0.25=0
+frame=31 scheduler_preference=FP32 executed=FP32 cpu=0.00% ram=13.11% inference_ms=151.01 detections_ge_0.25=1
+frame=32 scheduler_preference=FP32 executed=FP32 cpu=0.00% ram=13.11% inference_ms=144.41 detections_ge_0.25=0
+frame=33 scheduler_preference=FP32 executed=FP32 cpu=0.00% ram=13.11% inference_ms=177.97 detections_ge_0.25=0
+frame=34 scheduler_preference=FP32 executed=FP32 cpu=4.76% ram=13.11% inference_ms=128.44 detections_ge_0.25=1
+frame=35 scheduler_preference=FP32 executed=FP32 cpu=0.00% ram=13.11% inference_ms=143.53 detections_ge_0.25=0
+frame=36 scheduler_preference=FP32 executed=FP32 cpu=4.76% ram=13.11% inference_ms=139.37 detections_ge_0.25=0
+frame=37 scheduler_preference=FP32 executed=FP32 cpu=0.00% ram=13.11% inference_ms=156.01 detections_ge_0.25=0
+frame=38 scheduler_preference=FP32 executed=FP32 cpu=0.00% ram=13.11% inference_ms=130.47 detections_ge_0.25=1
+frame=39 scheduler_preference=FP32 executed=FP32 cpu=4.76% ram=13.11% inference_ms=125.50 detections_ge_0.25=0
+frame=40 scheduler_preference=FP32 executed=FP32 cpu=4.76% ram=13.11% inference_ms=120.91 detections_ge_0.25=0
+frame=41 scheduler_preference=FP32 executed=FP32 cpu=42.11% ram=13.16% inference_ms=244.25 detections_ge_0.25=1
+frame=42 scheduler_preference=FP32 executed=FP32 cpu=61.11% ram=13.23% inference_ms=210.51 detections_ge_0.25=0
+frame=43 scheduler_preference=FP32 executed=FP32 cpu=50.00% ram=13.23% inference_ms=290.65 detections_ge_0.25=0
+frame=44 scheduler_preference=FP32 executed=FP32 cpu=50.00% ram=13.23% inference_ms=307.34 detections_ge_0.25=0
+frame=45 scheduler_preference=FP32 executed=FP32 cpu=50.00% ram=13.23% inference_ms=292.62 detections_ge_0.25=0
+frame=46 scheduler_preference=FP32 executed=FP32 cpu=55.00% ram=13.13% inference_ms=254.47 detections_ge_0.25=0
+frame=47 scheduler_preference=FP32 executed=FP32 cpu=52.63% ram=13.15% inference_ms=288.39 detections_ge_0.25=0
+frame=48 scheduler_preference=FP32 executed=FP32 cpu=50.00% ram=13.15% inference_ms=258.42 detections_ge_0.25=0
+frame=49 scheduler_preference=FP32 executed=FP32 cpu=57.14% ram=13.15% inference_ms=258.19 detections_ge_0.25=0
+frame=50 scheduler_preference=FP32 executed=FP32 cpu=52.38% ram=13.15% inference_ms=300.76 detections_ge_0.25=0
+frame=51 scheduler_preference=FP32 executed=FP32 cpu=52.63% ram=13.15% inference_ms=208.08 detections_ge_0.25=1
+frame=52 scheduler_preference=FP32 executed=FP32 cpu=63.16% ram=13.24% inference_ms=262.28 detections_ge_0.25=0
+frame=53 scheduler_preference=FP32 executed=FP32 cpu=52.63% ram=13.24% inference_ms=230.14 detections_ge_0.25=0
+frame=54 scheduler_preference=FP32 executed=FP32 cpu=61.90% ram=13.24% inference_ms=229.92 detections_ge_0.25=1
+frame=55 scheduler_preference=FP32 executed=FP32 cpu=4.76% ram=13.24% inference_ms=124.10 detections_ge_0.25=0
+frame=56 scheduler_preference=FP32 executed=FP32 cpu=0.00% ram=13.24% inference_ms=124.57 detections_ge_0.25=0
+frame=57 scheduler_preference=FP32 executed=FP32 cpu=4.76% ram=13.24% inference_ms=159.92 detections_ge_0.25=1
+frame=58 scheduler_preference=FP32 executed=FP32 cpu=0.00% ram=13.24% inference_ms=136.95 detections_ge_0.25=1
+frame=59 scheduler_preference=FP32 executed=FP32 cpu=0.00% ram=13.24% inference_ms=141.99 detections_ge_0.25=0
+frame=60 scheduler_preference=FP32 executed=FP32 cpu=0.00% ram=13.24% inference_ms=142.62 detections_ge_0.25=1
+frame=61 scheduler_preference=FP32 executed=FP32 cpu=0.00% ram=13.24% inference_ms=164.95 detections_ge_0.25=0
+frame=62 scheduler_preference=FP32 executed=FP32 cpu=0.00% ram=13.24% inference_ms=140.45 detections_ge_0.25=0
+frame=63 scheduler_preference=FP32 executed=FP32 cpu=0.00% ram=13.24% inference_ms=145.10 detections_ge_0.25=1
+frame=64 scheduler_preference=FP32 executed=FP32 cpu=0.00% ram=13.24% inference_ms=137.30 detections_ge_0.25=1
+frame=65 scheduler_preference=FP32 executed=FP32 cpu=0.00% ram=13.24% inference_ms=130.62 detections_ge_0.25=0
+frame=66 scheduler_preference=FP32 executed=FP32 cpu=15.00% ram=13.24% inference_ms=148.49 detections_ge_0.25=0
+frame=67 scheduler_preference=FP32 executed=FP32 cpu=5.26% ram=13.24% inference_ms=139.92 detections_ge_0.25=0
+frame=68 scheduler_preference=FP32 executed=FP32 cpu=5.00% ram=13.24% inference_ms=141.22 detections_ge_0.25=0
+frame=69 scheduler_preference=FP32 executed=FP32 cpu=0.00% ram=13.24% inference_ms=145.61 detections_ge_0.25=0
+frame=70 scheduler_preference=FP32 executed=FP32 cpu=10.53% ram=13.24% inference_ms=129.65 detections_ge_0.25=1
+frame=71 scheduler_preference=FP32 executed=FP32 cpu=5.00% ram=13.24% inference_ms=136.69 detections_ge_0.25=1
+frame=72 scheduler_preference=FP32 executed=FP32 cpu=5.26% ram=13.24% inference_ms=148.14 detections_ge_0.25=0
+frame=73 scheduler_preference=FP32 executed=FP32 cpu=0.00% ram=13.24% inference_ms=140.29 detections_ge_0.25=0
+frame=74 scheduler_preference=FP32 executed=FP32 cpu=10.00% ram=13.24% inference_ms=151.31 detections_ge_0.25=0
+frame=75 scheduler_preference=FP32 executed=FP32 cpu=4.76% ram=13.24% inference_ms=132.47 detections_ge_0.25=0
+frame=76 scheduler_preference=FP32 executed=FP32 cpu=0.00% ram=13.24% inference_ms=129.75 detections_ge_0.25=1
+frame=77 scheduler_preference=FP32 executed=FP32 cpu=0.00% ram=13.24% inference_ms=149.07 detections_ge_0.25=1
+frame=78 scheduler_preference=FP32 executed=FP32 cpu=0.00% ram=13.24% inference_ms=155.35 detections_ge_0.25=1
+frame=79 scheduler_preference=FP32 executed=FP32 cpu=0.00% ram=13.24% inference_ms=150.54 detections_ge_0.25=1
+frame=80 scheduler_preference=FP32 executed=FP32 cpu=0.00% ram=13.24% inference_ms=144.25 detections_ge_0.25=1
+frame=81 scheduler_preference=FP32 executed=FP32 cpu=0.00% ram=13.24% inference_ms=146.87 detections_ge_0.25=0
+frame=82 scheduler_preference=FP32 executed=FP32 cpu=0.00% ram=13.24% inference_ms=164.63 detections_ge_0.25=0
+frame=83 scheduler_preference=FP32 executed=FP32 cpu=0.00% ram=13.24% inference_ms=138.92 detections_ge_0.25=0
+frame=84 scheduler_preference=FP32 executed=FP32 cpu=5.26% ram=13.24% inference_ms=149.26 detections_ge_0.25=0
+frame=85 scheduler_preference=FP32 executed=FP32 cpu=0.00% ram=13.24% inference_ms=149.12 detections_ge_0.25=0
+frame=86 scheduler_preference=FP32 executed=FP32 cpu=0.00% ram=13.24% inference_ms=163.09 detections_ge_0.25=1
+frame=87 scheduler_preference=FP32 executed=FP32 cpu=0.00% ram=13.24% inference_ms=138.01 detections_ge_0.25=0
+frame=88 scheduler_preference=FP32 executed=FP32 cpu=0.00% ram=13.24% inference_ms=130.48 detections_ge_0.25=0
+frame=89 scheduler_preference=FP32 executed=FP32 cpu=0.00% ram=13.24% inference_ms=162.29 detections_ge_0.25=0
+
+========== EDGEPILOT BENCHMARK SUMMARY ==========
+Mode: adaptive
+Total Frames: 90
+Average Inference Latency: 162.20 ms
+P95 Inference Latency: 288.39 ms
+Model Switches: 0
+Total Detections (score >= 0.25): 28
+=================================================
+
+
+STDERR:
+[0;93m2026-12-12 19:19:07.495135054 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '/detection_model/backbone/extra.2/extra.2.1/extra.2.1.2/Constant_output_0'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-12 19:19:07.495805636 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '/detection_model/head/classification_head/module_list.3/module_list.3.0/module_list.3.0.2/Constant_output_0'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-12 19:19:07.495920681 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '/detection_model/head/regression_head/module_list.1/module_list.1.0/module_list.1.0.2/Constant_output_0'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-12 19:19:07.496184070 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '/detection_model/head/regression_head/module_list.0/module_list.0.0/module_list.0.0.2/Constant_1_output_0'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-12 19:19:07.496332269 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '/detection_model/backbone/extra.2/extra.2.1/extra.2.1.2/Constant_1_output_0'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-12 19:19:07.496478885 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '/detection_model/backbone/extra.2/extra.2.0/extra.2.0.2/Constant_output_0'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-12 19:19:07.496675374 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '/detection_model/backbone/extra.3/extra.3.1/extra.3.1.2/Constant_1_output_0'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-12 19:19:07.496909473 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '/detection_model/head/classification_head/module_list.5/module_list.5.0/module_list.5.0.2/Constant_output_0'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-12 19:19:07.497023459 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '/detection_model/backbone/extra.3/extra.3.0/extra.3.0.2/Constant_output_0'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-12 19:19:07.497114895 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '/detection_model/head/regression_head/module_list.5/module_list.5.0/module_list.5.0.2/Constant_1_output_0'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-12 19:19:07.497190669 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '/detection_model/head/regression_head/module_list.4/module_list.4.0/module_list.4.0.2/Constant_output_0'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-12 19:19:07.497231268 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '/detection_model/head/classification_head/module_list.0/module_list.0.0/module_list.0.0.2/Constant_output_0'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-12 19:19:07.497261450 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '/detection_model/head/classification_head/module_list.0/module_list.0.0/module_list.0.0.2/Constant_1_output_0'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-12 19:19:07.497427614 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '/detection_model/head/regression_head/module_list.5/module_list.5.0/module_list.5.0.2/Constant_output_0'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-12 19:19:07.497486489 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '/detection_model/backbone/extra.0/extra.0.2/extra.0.2.2/Constant_output_0'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-12 19:19:07.497507073 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '/detection_model/backbone/extra.1/extra.1.2/extra.1.2.2/Constant_output_0'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-12 19:19:07.497548925 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '/detection_model/head/classification_head/module_list.3/module_list.3.0/module_list.3.0.2/Constant_1_output_0'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-12 19:19:07.497571849 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '/detection_model/head/classification_head/module_list.2/module_list.2.0/module_list.2.0.2/Constant_output_0'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-12 19:19:07.497599367 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '/detection_model/backbone/extra.0/extra.0.1/extra.0.1.2/Constant_output_0'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-12 19:19:07.497709478 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '/detection_model/head/classification_head/module_list.4/module_list.4.0/module_list.4.0.2/Constant_1_output_0'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-12 19:19:07.497866105 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '/detection_model/backbone/extra.1/extra.1.2/extra.1.2.2/Constant_1_output_0'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-12 19:19:07.498024819 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '/detection_model/backbone/extra.0/extra.0.0/extra.0.0.2/Constant_output_0'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-12 19:19:07.498043348 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '/detection_model/head/classification_head/module_list.5/module_list.5.0/module_list.5.0.2/Constant_1_output_0'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-12 19:19:07.498053647 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '/detection_model/head/regression_head/module_list.1/module_list.1.0/module_list.1.0.2/Constant_1_output_0'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-12 19:19:07.498110761 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '/detection_model/backbone/extra.2/extra.2.0/extra.2.0.2/Constant_1_output_0'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-12 19:19:07.498208386 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '/detection_model/backbone/extra.2/extra.2.2/extra.2.2.2/Constant_output_0'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-12 19:19:07.498229522 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '/detection_model/backbone/extra.0/extra.0.2/extra.0.2.2/Constant_1_output_0'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-12 19:19:07.498290970 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '/detection_model/backbone/extra.0/extra.0.0/extra.0.0.2/Constant_1_output_0'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-12 19:19:07.498298446 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '/detection_model/backbone/extra.0/extra.0.1/extra.0.1.2/Constant_1_output_0'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-12 19:19:07.498307874 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '/detection_model/backbone/extra.1/extra.1.0/extra.1.0.2/Constant_output_0'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-12 19:19:07.498314927 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '/detection_model/backbone/extra.1/extra.1.0/extra.1.0.2/Constant_1_output_0'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-12 19:19:07.498324181 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '/detection_model/backbone/extra.1/extra.1.1/extra.1.1.2/Constant_output_0'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-12 19:19:07.498330570 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '/detection_model/backbone/extra.1/extra.1.1/extra.1.1.2/Constant_1_output_0'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-12 19:19:07.498340023 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '/detection_model/backbone/extra.2/extra.2.2/extra.2.2.2/Constant_1_output_0'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-12 19:19:07.498346414 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '/detection_model/backbone/extra.3/extra.3.0/extra.3.0.2/Constant_1_output_0'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-12 19:19:07.498353923 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '/detection_model/backbone/extra.3/extra.3.2/extra.3.2.2/Constant_output_0'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-12 19:19:07.498360961 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '/detection_model/backbone/extra.3/extra.3.2/extra.3.2.2/Constant_1_output_0'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-12 19:19:07.498366426 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '/detection_model/head/regression_head/module_list.0/module_list.0.0/module_list.0.0.2/Constant_output_0'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-12 19:19:07.498381850 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '/detection_model/head/regression_head/module_list.2/module_list.2.0/module_list.2.0.2/Constant_output_0'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-12 19:19:07.498388460 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '/detection_model/head/regression_head/module_list.2/module_list.2.0/module_list.2.0.2/Constant_1_output_0'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-12 19:19:07.498409887 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '/detection_model/head/classification_head/module_list.2/module_list.2.0/module_list.2.0.2/Constant_1_output_0'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-12 19:19:07.498419955 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '/detection_model/head/regression_head/module_list.3/module_list.3.0/module_list.3.0.2/Constant_output_0'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-12 19:19:07.498427179 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '/detection_model/head/regression_head/module_list.3/module_list.3.0/module_list.3.0.2/Constant_1_output_0'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-12 19:19:07.498441534 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '/detection_model/head/regression_head/module_list.4/module_list.4.0/module_list.4.0.2/Constant_1_output_0'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-12 19:19:07.498473266 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '/detection_model/head/classification_head/module_list.1/module_list.1.0/module_list.1.0.2/Constant_output_0'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-12 19:19:07.498481236 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '/detection_model/head/classification_head/module_list.1/module_list.1.0/module_list.1.0.2/Constant_1_output_0'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-12 19:19:07.498502751 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '/detection_model/head/classification_head/module_list.4/module_list.4.0/module_list.4.0.2/Constant_output_0'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-12 19:19:07.498577437 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '/detection_model/backbone/extra.3/extra.3.1/extra.3.1.2/Constant_output_0'. It is not used by any node and should be removed from the model.[m

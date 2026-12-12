@@ -1,0 +1,25 @@
+{
+  "project": "EdgePilot",
+  "module": 7,
+  "test_type": "synthetic_video_fp32_smoke_benchmark",
+  "environment": "Google Colab CPU runtime",
+  "model": "models/fp32/ssdlite_mobilenet_v3_fp32.onnx",
+  "video": "test_data/videos/edgepilot_synthetic_test.mp4",
+  "frames_processed": 10,
+  "detections_above_threshold": 3,
+  "average_inference_ms": 288.57,
+  "frame_results": [
+    "frame=0 scheduler_preference=FP32 executed=FP32 cpu=0.00% ram=11.81% inference_ms=173.35 detections_ge_0.25=0",
+    "frame=1 scheduler_preference=FP32 executed=FP32 cpu=4.76% ram=11.89% inference_ms=169.07 detections_ge_0.25=1",
+    "frame=2 scheduler_preference=FP32 executed=FP32 cpu=61.11% ram=11.99% inference_ms=291.71 detections_ge_0.25=0",
+    "frame=3 scheduler_preference=FP32 executed=FP32 cpu=50.00% ram=12.07% inference_ms=329.07 detections_ge_0.25=0",
+    "frame=4 scheduler_preference=FP32 executed=FP32 cpu=55.00% ram=12.07% inference_ms=358.81 detections_ge_0.25=0",
+    "frame=5 scheduler_preference=FP32 executed=FP32 cpu=52.38% ram=12.07% inference_ms=337.03 detections_ge_0.25=0",
+    "frame=6 scheduler_preference=FP32 executed=FP32 cpu=70.00% ram=12.09% inference_ms=286.28 detections_ge_0.25=1",
+    "frame=7 scheduler_preference=FP32 executed=FP32 cpu=55.00% ram=12.09% inference_ms=332.94 detections_ge_0.25=1",
+    "frame=8 scheduler_preference=FP32 executed=FP32 cpu=52.63% ram=12.18% inference_ms=274.91 detections_ge_0.25=0",
+    "frame=9 scheduler_preference=FP32 executed=FP32 cpu=50.00% ram=12.18% inference_ms=332.57 detections_ge_0.25=0"
+  ],
+  "wall_time_seconds": 5.25,
+  "timestamp_utc": "2026-12-12T17:03:00.022312+00:00"
+}

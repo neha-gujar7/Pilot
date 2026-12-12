@@ -1,0 +1,11 @@
+{
+  "mode": "adaptive",
+  "total_frames": 90,
+  "average_latency_ms": 169.37,
+  "p95_latency_ms": 294.9,
+  "model_switches": 2,
+  "detections": 28,
+  "exit_code": 0,
+  "switching_observed": true,
+  "scheduler_execution_match": true
+}

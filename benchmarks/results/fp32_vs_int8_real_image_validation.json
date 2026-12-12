@@ -1,0 +1,46 @@
+{
+    "project": "EdgePilot",
+    "test_type": "FP32_vs_INT8_real_image_comparison",
+    "date_utc": "2026-12-12T17:57:10.608653+00:00",
+    "execution_provider": "CPUExecutionProvider",
+    "preprocessing": {
+        "color": "RGB",
+        "resize": [
+            320,
+            320
+        ],
+        "normalization": "[0,1]",
+        "layout": "NCHW"
+    },
+    "confidence_threshold": 0.25,
+    "iou_threshold": 0.5,
+    "results": {
+        "bus.jpg": {
+            "fp32_detections": 4,
+            "int8_detections": 4,
+            "matched_detections": 4,
+            "mean_iou": 0.9576,
+            "mean_score_difference": 0.03488
+        },
+        "zidane.jpg": {
+            "fp32_detections": 2,
+            "int8_detections": 2,
+            "matched_detections": 2,
+            "mean_iou": 0.7465,
+            "mean_score_difference": 0.03154
+        }
+    },
+    "aggregate": {
+        "total_fp32_detections": 6,
+        "total_int8_detections": 6,
+        "total_matched_detections": 6,
+        "combined_mean_iou": 0.8872
+    },
+    "limitations": [
+        "Only two real images evaluated.",
+        "No ground-truth accuracy evaluation performed.",
+        "Results measure agreement with FP32, not absolute detection accuracy."
+    ],
+    "accuracy_verified": false,
+    "status": "preliminary_validation_passed"
+}

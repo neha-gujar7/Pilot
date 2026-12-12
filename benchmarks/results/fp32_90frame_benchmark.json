@@ -1,0 +1,9 @@
+{
+  "mode": "fp32",
+  "total_frames": 90,
+  "average_latency_ms": 202.2,
+  "p95_latency_ms": 550.9,
+  "model_switches": 0,
+  "detections": 28,
+  "exit_code": 0
+}

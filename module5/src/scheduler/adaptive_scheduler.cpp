@@ -46,11 +46,19 @@ std::optional<ScheduledTask> AdaptiveScheduler::next(const ResourceSnapshot& res
         if (candidate > best_score) { best = it; best_score = candidate; }
     }
     Task selected = *best;
+    const ModelVariant selected_model = chooseModel(selected, resources);
     pending_.erase(best);
+
     const bool at_risk = selected.deadline_at_ms > 0 &&
         (now_ms >= selected.deadline_at_ms ||
          selected.deadline_at_ms - now_ms <= selected.estimated_runtime_ms);
-    return ScheduledTask{std::move(selected), chooseModel(*best, resources), best_score, at_risk};
+
+    return ScheduledTask{
+        std::move(selected),
+        selected_model,
+        best_score,
+        at_risk
+    };
 }
 std::size_t AdaptiveScheduler::pendingCount() const {
     std::lock_guard<std::mutex> lock(mutex_); return pending_.size();

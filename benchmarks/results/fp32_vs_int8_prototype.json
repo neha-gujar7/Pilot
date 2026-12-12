@@ -1,0 +1,14 @@
+{
+    "fp32_size_mb": 13.633,
+    "int8_size_mb": 5.037,
+    "size_reduction_percent": 63.05,
+    "box_max_abs_difference": 301.2543,
+    "box_mean_abs_difference": 99.5058,
+    "score_max_abs_difference": 0.06761,
+    "score_mean_abs_difference": 0.01391,
+    "label_matches": 250,
+    "label_total": 300,
+    "calibration_images": 2,
+    "accuracy_verified": false,
+    "status": "prototype"
+}

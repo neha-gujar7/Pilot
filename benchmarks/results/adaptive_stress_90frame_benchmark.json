@@ -1,0 +1,12 @@
+{
+  "mode": "adaptive_cpu_stress",
+  "total_frames": 90,
+  "average_latency_ms": 162.2,
+  "p95_latency_ms": 288.39,
+  "model_switches": 0,
+  "detections": 28,
+  "peak_sampled_cpu_percent": 63.16,
+  "cpu_threshold_percent": 75,
+  "stress_test_exit_code": 0,
+  "threshold_reached": false
+}
