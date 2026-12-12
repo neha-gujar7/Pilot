@@ -1,0 +1,17 @@
+{
+  "module": "Module 5 - Adaptive Task Scheduler",
+  "status": "verified",
+  "language": "C++17",
+  "demo_passed": true,
+  "unit_tests_passed": true,
+  "ctest_passed": true,
+  "policy": [
+    "priority scoring",
+    "deadline urgency",
+    "waiting-time aging",
+    "resource-aware FP32/INT8 selection",
+    "FP32 protection for accuracy-critical tasks"
+  ],
+  "resource_source": "ResourceSnapshot supplied by caller; Module 4 integration is a later step",
+  "verified_at_utc": "2026-12-12T08:31:05.909787+00:00"
+}
